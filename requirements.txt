@@ -1,0 +1,7 @@
+fastapi==0.119.0
+uvicorn==0.38.0
+asyncpg==0.30.0
+SQLAlchemy==2.0.44
+aiogram==3.22.0
+alembic==1.17.1
+python-dotenv==1.2.1
